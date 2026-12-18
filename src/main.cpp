@@ -20,8 +20,10 @@ class $modify(MyRetryLevelLayer, RetryLevelLayer) {
 		s_count = 0;
 		RetryLevelLayer::customSetup();
 	}
+	#ifndef GEODE_IS_IOS
 	void onMenu(CCObject* sender) {
 		s_count = 0;
 		RetryLevelLayer::onMenu(sender);
 	}
+	#endif
 };
