@@ -1,0 +1,14 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "beat.retry_confirm_exit",
+	"name": "Retry Confirm Exit",
+	"version": "v1.0.0",
+	"developer": "Beat",
+	"description": "Harder exiting levels on retry screen"
+}
